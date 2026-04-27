@@ -1,0 +1,9 @@
+.idea/
+android/*.iml
+*.iml
+flutter_01.log
+backend/node_modules/
+.dart_tool/
+build/
+.DS_Store
+backend/.env

@@ -1,0 +1,10 @@
+{
+  "final_story": "Kayıp kumanda tartışması önce İlayda'nın fazla temiz açıklamasıyla büyüdü, sonra Serdar'ın zayıf gerekçesi masayı iyice karıştırdı.",
+  "guilty_reveal": "Gerçek suçlu İlayda çıktı; masa bazen yanlışlıkla doğru yere çökebiliyor.",
+  "player_titles": [
+    {"player": "Burak", "title": "Hakim Koltuğunda Sabır Vergisi Ödeyen Adam"},
+    {"player": "İlayda", "title": "Fazla Temiz Açıklama Bakanı"},
+    {"player": "Serdar", "title": "Zayıf Gerekçe Milli Takımı"}
+  ],
+  "closing_roast": "Bu masa kumandayı değil, özgüveni kaybetmiş."
+}

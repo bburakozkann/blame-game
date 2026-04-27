@@ -1,0 +1,19 @@
+{
+  "phase_intro": "Kumanda hâlâ kayıp ve masa artık gereksiz özgüven kokuyor.",
+  "targeted_player": "İlayda",
+  "suspicion_shift": "Burak değil, İlayda'nın çok agresif savunması şu an masanın üstüne biraz fazla düzgün bırakılmış gibi.",
+  "new_story_detail": "Konu hâlâ sadece kumanda; herkes en son kimin elinde gördüğünü başka yere çekmeye çalışıyor.",
+  "judge_line": "Burak hakim olarak masayı doğru yerden sıkıştırıyor.",
+  "roast_lines": [
+    "Serdar'ın gerekçesi o kadar zayıf ki kumandanın pili bile daha dolu.",
+    "İlayda fazla düzenli konuşuyor; bu masada düzen bazen kamuflajdır."
+  ],
+  "memory_update": {
+    "phase_summary": "Kayıp kumanda tartışması İlayda'nın açıklamasıyla büyüdü.",
+    "strongest_suspect": "İlayda",
+    "funniest_reaction": "Serdar'ın zayıf gerekçesi",
+    "biggest_contradiction": "Herkes kumandayı görmediğini söylüyor ama herkes çok emin konuşuyor.",
+    "newly_added_story_detail": "Kumandayı en son kimin tuttuğu tartışması büyüdü.",
+    "tension_level": 3
+  }
+}

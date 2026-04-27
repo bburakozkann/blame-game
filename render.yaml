@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: blame-ai-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4.1-mini
+      - key: OPENAI_MODEL_DETECTIVE
+        value: gpt-4.1
+      - key: CORS_ALLOWED_ORIGINS
+        value: "*"

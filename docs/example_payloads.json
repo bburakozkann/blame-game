@@ -1,0 +1,64 @@
+{
+  "session": {
+    "id": "session-001",
+    "modeId": "judge",
+    "status": "phaseStory",
+    "currentPhaseIndex": 0,
+    "currentStep": "phaseStory",
+    "culpritPlayerId": "p2",
+    "players": [
+      {
+        "id": "p1",
+        "name": "Burak",
+        "roleId": "judge",
+        "hasSeenRole": true
+      },
+      {
+        "id": "p2",
+        "name": "Ilayda",
+        "roleId": "culprit",
+        "hasSeenRole": true
+      },
+      {
+        "id": "p3",
+        "name": "Efe",
+        "roleId": "innocent",
+        "hasSeenRole": true
+      }
+    ],
+    "phaseRecords": [
+      {
+        "phaseNumber": 1,
+        "aiStory": "Mutfakta kaybolan son baklava vakasi basladi...",
+        "discussionDurationSeconds": 180,
+        "playerInputs": [
+          {
+            "playerId": "p1",
+            "accusedPlayerId": "p3",
+            "reason": "Cok hizli savunmaya gecti.",
+            "defense": "",
+            "suspiciousBehavior": "Gulerek sustu."
+          }
+        ],
+        "aiAnalysis": "Iki kisi ayni tarafa bakiyor, bu ya zeka ya da toplu sacmalik."
+      }
+    ],
+    "finalDecision": {
+      "accusedPlayerId": "p3",
+      "method": "judgeVerdict"
+    }
+  },
+  "phaseStoryRequest": {
+    "mode": "judge",
+    "phaseNumber": 2,
+    "players": ["Burak", "Ilayda", "Efe"],
+    "previousInputs": [
+      {
+        "accuser": "Burak",
+        "accused": "Efe",
+        "reason": "Cok hizli savunmaya gecti."
+      }
+    ],
+    "hiddenCulpritName": "Ilayda"
+  }
+}

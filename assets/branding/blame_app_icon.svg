@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>BLAME! App Icon</title>
+  <desc>Bold B exclamation mark logo for mobile app icon.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="112" y1="86" x2="918" y2="940" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+
+    <linearGradient id="creamGrad" x1="252" y1="205" x2="657" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF6D7"/>
+      <stop offset="0.52" stop-color="#F8EEC9"/>
+      <stop offset="1" stop-color="#EFE3B8"/>
+    </linearGradient>
+
+    <linearGradient id="redGrad" x1="738" y1="190" x2="844" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4555C"/>
+      <stop offset="1" stop-color="#D93642"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="120" y="120" width="800" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- App icon background -->
+  <rect x="72" y="72" width="880" height="880" rx="190" fill="url(#bgGrad)"/>
+  <rect x="78" y="78" width="868" height="868" rx="184" stroke="#262626" stroke-width="12" opacity="0.8"/>
+
+  <!-- Logo mark -->
+  <g filter="url(#softShadow)">
+    <!-- Stylized B -->
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="url(#creamGrad)"
+      d="M255 252H520C600 252 652 291 652 358C652 407 624 442 577 456C637 469 673 512 673 572C673 656 609 708 505 708H178L255 252ZM376 341L350 492H494C532 492 557 471 557 439C557 409 534 392 496 392H390L376 341ZM329 572L307 614H508C547 614 573 592 573 559C573 527 548 510 509 510H338L329 572Z"/>
+
+    <!-- Sharp cut detail on B -->
+    <path d="M250 252H505L382 330H237L250 252Z" fill="#050505" opacity="0.98"/>
+    <path d="M329 572H498L285 708H178L329 572Z" fill="#050505" opacity="0.98"/>
+
+    <!-- Exclamation stem -->
+    <path d="M746 252H846L795 612H696L746 252Z" fill="url(#redGrad)"/>
+
+    <!-- Exclamation dot -->
+    <circle cx="735" cy="694" r="52" fill="url(#redGrad)"/>
+  </g>
+</svg>

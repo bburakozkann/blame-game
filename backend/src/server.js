@@ -43,11 +43,12 @@ app.post('/blame/ai', async (req, res) => {
     }
 
     const context = parsePromptContext(prompt);
-    const isPremiumNarrativeMode =
+    const requiresJson =
       type.startsWith('detective_') ||
       type.startsWith('kadi_') ||
-      type === 'phase' ||
+      type.startsWith('phase_') ||
       type === 'final_reveal';
+    const isPremiumNarrativeMode = requiresJson;
     const model = isPremiumNarrativeMode ? modelDetective : modelDefault;
     const maxTokens = isPremiumNarrativeMode
       ? 3000
@@ -64,6 +65,7 @@ app.post('/blame/ai', async (req, res) => {
       ],
       max_completion_tokens: maxTokens,
       temperature,
+      ...(requiresJson ? { response_format: { type: 'json_object' } } : {}),
     });
 
     const text = completion.choices?.[0]?.message?.content?.trim() ?? '';
